@@ -31,6 +31,7 @@
 - [timestamp] — session started
 - [timestamp] — now step taken: [describe what the user did]
 - [timestamp] — tomorrow and day-after steps scheduled via [channel]
+- [timestamp]: daily 10:30am check-in set via [channel], until the user says stop
 - [any refusals or notable moments]
 
 ## Check-in log

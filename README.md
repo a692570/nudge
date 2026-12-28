@@ -2,7 +2,7 @@
 
 Most people know what they want. They just haven't taken the first step.
 
-Nudge is a small set of prompts and templates you install into the AI assistant you already run daily. Claude Code, Codex, Cursor, Hermes, whatever you use as your life OS, not just your coding tool. Your agent runs you through a short exercise that turns the things you keep saying you want into actions you take this week.
+Nudge is a small set of prompts and templates you install into the AI assistant you already run daily. Claude Code, Codex, Cursor, Hermes, whatever you use as your life OS, not just your coding tool. Your agent runs you through an exercise that turns the things you keep saying you want into actions you take this week.
 
 Not next month. Not Monday. Today, before you close the chat.
 
@@ -24,12 +24,12 @@ flowchart LR
     D --> E[research<br/>find 3 people who've done it]
     E --> F[steps<br/>now, tomorrow 11am, day after 11am]
     F --> G[schedule<br/>push to your channels]
-    G --> H[check-in<br/>daily until the chain holds]
+    G --> H[check-in<br/>daily at 10:30am until you stop it]
     G -.->|the now step happens before the session ends| I[you've started]
     H -.->|day 3| I
 ```
 
-The whole exercise runs in about 20 minutes. The first action happens before you close the chat. The next two happen before 11am the next two mornings. The check-in holds the chain for three days. By day three, you've moved.
+The whole exercise takes about 75 minutes. Naming what you want takes 20 of them, and the research and steps for your four dreams take most of the rest. The first action happens before you close the chat. The next two happen before 11am the next two mornings. The check-in holds the chain for three days. By day three, you've moved.
 
 ## Get started
 
@@ -52,18 +52,18 @@ That's it. Your agent will pull the protocol, read the guardrails, and start the
 
 If your agent has a skills system (Hermes, some Claude Code setups), you can install nudge permanently:
 
-1. Clone or download this repo.
-2. Drop the `nudge/` directory into your agent's skills folder.
-3. Tell your agent: "run nudge" or "start a dreamline."
+1. Clone this repo into your agent's skills folder. For Claude Code that is `git clone https://github.com/a692570/nudge.git ~/.claude/skills/nudge`.
+2. Check that `SKILL.md` sits directly inside the `nudge/` folder. If you downloaded the ZIP, rename `nudge-main` to `nudge`.
+3. Start a new session and tell your agent: "run nudge" or "start a dreamline."
 
-The agent loads the protocol on demand and runs you through it whenever you ask.
+The agent finds `SKILL.md`, loads the protocol on demand, and runs you through it whenever you ask.
 
 ### What you'll have at the end
 
 - A markdown file (`dreamline-[date].md`) with your four dreams, the research, and the three steps for each
 - One action already taken today
 - Two reminders scheduled for tomorrow and the day after, before 11am
-- A daily check-in set for 10:30am until you tell it to stop
+- A daily check-in set for 10:30am until you tell it to stop, if your agent or calendar can schedule one
 
 ## The problem it solves
 
@@ -71,13 +71,13 @@ You have a list of things you want. Learn a language. Live in another country. W
 
 The gap between wanting and doing is not a motivation problem. It's a structure problem. Most goals are too vague to act on, too far away to start, and too unscheduled to survive the first busy week.
 
-Nudge fixes the structure. It runs you through a short exercise that:
+Nudge fixes the structure. It runs you through an exercise that:
 
 1. **Forces you to name what you actually want**, not what sounds good to say out loud. The embarrassing version. The Ferrari. The move to Tokyo. The thing you'd be shy to tell your parents.
 2. **Converts states into actions.** "Be a great cook" is a state with no endpoint. "Cook Christmas dinner for 8 people without help" is an action you can take.
 3. **Finds three people who've done each thing** and shows you the concrete steps they took. You're not guessing at the path. You're following a path that worked.
 4. **Generates three steps you take now, tomorrow before 11am, and the day after before 11am.** Specific, grounded in the research, doable without anyone's permission.
-5. **Checks in with you each morning** until the chain holds. Three days. Three steps. By day three, you've moved.
+5. **Checks in with you each morning** until you tell it to stop. Three days. Three steps. By day three, you've moved.
 
 ## Where it comes from
 
@@ -91,6 +91,7 @@ Nudge does not name your dreams for you. It does not write your steps without yo
 
 ## What's inside
 
+- `SKILL.md`: the entry point for agents with a skills folder
 - `protocol.md` — the full exercise, stage by stage
 - `guardrails.md` — where the agent stops (the assist-don't-replace boundary)
 - `prompts/` — the prompts for each stage (intake, being-to-doing, research, steps, schedule, daily check-in)

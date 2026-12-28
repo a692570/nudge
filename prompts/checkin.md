@@ -1,6 +1,6 @@
 # Stage 8 prompt — Daily check-in (ongoing)
 
-The retention loop. Without this, the dreamline dies in 72 hours. The agent checks in daily at a set time (default 10:30am local, before the 11am deadline) and runs the user through a short review.
+The retention loop. Without this, the dreamline dies in 72 hours. The agent checks in daily at 10:30am local, before the 11am deadline, on the recurring schedule created in Stage 7 (`prompts/schedule.md`). It keeps going until the user says stop, and it runs the user through a short review.
 
 ## The check-in structure
 

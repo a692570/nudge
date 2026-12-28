@@ -1,6 +1,6 @@
 # Stage 7 prompt — Schedule
 
-Schedule the three steps. The first step must happen today, before the session ends. The tomorrow and day-after steps must be set for before 11am local time.
+Schedule the three steps and the daily check-in. The first step must happen today, before the session ends. The tomorrow and day-after steps must be set for before 11am local time.
 
 ## Delivery options
 
@@ -23,6 +23,18 @@ For the tomorrow and day-after steps, schedule a reminder for 10:30am local time
 - The step (one sentence)
 - The person whose path this step came from (the research link)
 - A line: "this is your 11am step. take it before the day's friction accumulates."
+
+## The daily check-in
+
+Set one recurring job for 10:30am local time every day, starting tomorrow. It runs until the user says stop. Set it in this session, because Stage 8 never happens without it.
+
+- **The agent can schedule its own runs:** create a daily job that opens the user's dreamline file, follows `prompts/checkin.md`, and sends the questions to the channel the user picked.
+- **Calendar only:** create a daily repeating 10:30am event called "nudge check-in" with this text in it: "Open your agent and say: run my nudge check-in."
+- **Neither:** tell the user plainly that nothing will prompt them, and ask them to set a daily 10:30am alarm before the session ends.
+
+On the first two mornings the check-in and the 11am reminder land at the same time. Send them as one message.
+
+Before you close, read the schedule back: the two step reminders, the check-in time and time zone, the channel, and how to stop it ("tell me to stop the nudge check-in"). Then write it in the session log. Only say the check-in is set if the job or event was actually created.
 
 ## Refusals to schedule
 

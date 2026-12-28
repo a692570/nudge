@@ -4,7 +4,7 @@ This is the Tim Ferriss Dreamlining exercise from *The 4-Hour Workweek*, structu
 
 ## What dreamlining is
 
-A 20-minute exercise to define what you actually want, convert abstract desires into concrete actions, and force the first step to happen within 48 hours. It replaces goal-setting (which is abstract and deferred) with action-setting (which is specific and immediate).
+An exercise of about 75 minutes to define what you actually want, convert abstract desires into concrete actions, and force the first step to happen within 48 hours. It replaces goal-setting (which is abstract and deferred) with action-setting (which is specific and immediate).
 
 ## The protocol, stage by stage
 
@@ -44,11 +44,11 @@ The steps must be grounded in the research from Stage 5. Not generic advice. "Em
 
 ### Stage 7: Schedule
 
-Schedule the three steps. Push to the user's calendar, Telegram, Slack, or a local file. The 11am deadline is Ferriss's specific protocol, not a generic reminder. The first step must happen today. Use `prompts/schedule.md`.
+Schedule the three steps and the daily 10:30am check-in from Stage 8. Push to the user's calendar, Telegram, Slack, or a local file. The 11am deadline is Ferriss's specific protocol, not a generic reminder. The first step must happen today. Use `prompts/schedule.md`.
 
 ### Stage 8: Daily check-in (ongoing)
 
-At a set time each morning (before 11am local), the agent asks: did you do yesterday's step? what's today's step? what's blocking you? This is the retention loop. Without it, the dreamline dies in 72 hours. Use `prompts/checkin.md`.
+At 10:30am local each morning, on the recurring schedule set in Stage 7 and until the user says stop, the agent asks: did you do yesterday's step? what's today's step? what's blocking you? This is the retention loop. Without it, the dreamline dies in 72 hours. Use `prompts/checkin.md`.
 
 ## The file format
 

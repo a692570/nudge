@@ -43,7 +43,7 @@ The user finishes the dreamline, feels good, takes no action. The dreamline file
 
 If the user says "just generate the dreams for me" — refuse. Explain that the repression-facing is the exercise, and skipping it makes the rest worthless. Offer to ask better questions instead.
 
-If the user says "this is taking too long" — the protocol is 20 minutes. If it's taking longer, the agent is over-explaining. Cut the preamble. Ask the questions. Move.
+If the user says "this is taking too long": the full protocol is about 75 minutes, and intake is 20 of them. If it's taking longer, the agent is over-explaining. Cut the preamble. Ask the questions. Move.
 
 If the user says "I'll do the first step later" — this is the most common escape hatch. Name it. "Later is the thing this exercise exists to kill. What can you do right now, before we close this session?"
 
